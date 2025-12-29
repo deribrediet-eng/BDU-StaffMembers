@@ -1,0 +1,788 @@
+{
+  "institution": "Bahir Dar University",
+  "college": "College of Science",
+  "last_updated": "2025-12-28",
+  "source_urls": [
+    "https://www.bdu.edu.et/cos/mathematics-?page=1",
+    "https://www.bdu.edu.et/cos/mathematics-?page=2",
+    "https://www.bdu.edu.et/cos/statistics?page=0",
+    "https://www.bdu.edu.et/cos/statistics?page=1"
+  ],
+  "notes": "Photo URLs are not provided on the source pages. The photo_url field is included as null for future enrichment.",
+  "departments": {
+    "Mathematics": [
+      {
+        "name": "Abdu Mohammed",
+        "title": "Assistant Professor",
+        "photo_url": null
+      },
+      {
+        "name": "Tilahun Mekonnen",
+        "title": "Assistant Professor",
+        "photo_url": null
+      },
+      {
+        "name": "Endalew Getnet",
+        "title": "Associate Professor",
+        "photo_url": null
+      },
+      {
+        "name": "Berhanu Assaye",
+        "title": "Professor",
+        "photo_url": null
+      },
+      {
+        "name": "Awoke Andargie",
+        "title": "Professor",
+        "photo_url": null
+      },
+      {
+        "name": "Tesfaye Kebede",
+        "title": "Associate Professor",
+        "photo_url": null
+      },
+      {
+        "name": "Mollalgn Haile",
+        "title": "Associate Professor",
+        "photo_url": null
+      },
+      {
+        "name": "Molalign Adam",
+        "title": "Assistant Professor",
+        "photo_url": null
+      },
+      {
+        "name": "Hunegnaw Dessie",
+        "title": "Associate Professor",
+        "photo_url": null
+      },
+      {
+        "name": "Gurju Awgichew",
+        "title": "Associate Professor",
+        "photo_url": null
+      },
+      {
+        "name": "Ermias Alemayehu",
+        "title": "Lecturer",
+        "photo_url": null
+      },
+      {
+        "name": "Dawit Melese",
+        "title": "Associate Professor",
+        "photo_url": null
+      }
+    ],
+    "Statistics": [
+      {
+        "name": "Zelalem Dessie",
+        "title": "Associate Professor",
+        "photo_url": null
+      },
+      {
+        "name": "Lijalem Melie",
+        "title": "Assistant Professor",
+        "photo_url": null
+      },
+      {
+        "name": "Denekew Bitew",
+        "title": "Associate Professor",
+        "photo_url": null
+      },
+      {
+        "name": "Godada Keleb",
+        "title": "Lecturer",
+        "photo_url": null
+      },
+      {
+        "name": "Aweke Mitku",
+        "title": "Assistant Professor",
+        "photo_url": null
+      },
+      {
+        "name": "Worku Mekonnen",
+        "title": "Assistant Professor",
+        "photo_url": null
+      },
+      {
+        "name": "Solomon Wondaya",
+        "title": "Chief Technical Assistant",
+        "photo_url": null
+      },
+      {
+        "name": "Senait Cherie",
+        "title": "Lecturer",
+        "photo_url": null
+      },
+      {
+        "name": "Melkamu Ayana",
+        "title": "Assistant Professor",
+        "photo_url": null
+      },
+      {
+        "name": "Haile Mekonnen",
+        "title": "Associate Professor",
+        "photo_url": null
+      },
+      {
+        "name": "Gashu Workneh",
+        "title": "Lecturer",
+        "photo_url": null
+      },
+      {
+        "name": "Demeke Lakew",
+        "title": "Associate Professor",
+        "photo_url": null
+      },
+      {
+        "name": "Birtukan Fitayehu",
+        "title": "Lecturer",
+        "photo_url": null
+      },
+      {
+        "name": "Berhanie Ayele",
+        "title": "Lecturer",
+        "photo_url": null
+      },
+      {
+        "name": "Awoke Seyom",
+        "title": "Professor",
+        "photo_url": null
+      },
+      {
+        "name": "Anteneh Yehalem",
+        "title": "Lecturer",
+        "photo_url": null
+      },
+      {
+        "name": "Adane Kasie",
+        "title": "Lecturer",
+        "photo_url": null
+      },
+      {
+        "name": "Abay Kassa",
+        "title": "Lecturer",
+        "photo_url": null
+      },
+      {
+        "name": "Dereje Tesfaye",
+        "title": "Assistant Professor",
+        "photo_url": null
+      } 
+      
+    ]
+  }
+}
+
+
+{
+      "department": "Biology",
+  "university": "Bahir Dar University",
+  "staff": [
+    {
+      "name": "Workiye Worie",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Belay Anelay",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Melkamu Andargie",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Belaynesh Tazebew",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Mekides Hone",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Dessalegn Tadele",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Fasil Adugna",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Alemayehu Abate",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Ziyin Mihretie",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Bizuayehu Kerisew",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Sissay Menkir",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Ali Seid",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Getachew Beneberu",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Dessalegn Ejigu",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Baye Sitotaw",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Zewdu Kifle",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Tirusew Sema",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Getahun Yemata",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Yelfwagash Asmare",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Abaineh Munshea",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Animut Mekuriaw",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Wubetie Adnew",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Tamirat Hailegebriel",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Sileshi Andualem",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Nega Tassie",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Negash Kabtimer",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Mulugeta Kibret",
+      "title": "Professor"
+    },
+    {
+      "name": "Melkamu Andargie",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Melaku Wale",
+      "title": "Professor"
+    },
+    {
+      "name": "Ibrahim Mohammed",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Habtamu Mekonne",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Gezahign Fentahun",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Endalkachew Nibret",
+      "title": "Professor"
+    },
+    {
+      "name": "Destaw Damtie",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Amera Moges",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Amare Bitew",
+      "title": "Associate Professor"
+    }
+    {
+      "name": "Abrhi Tsehay",
+      "title": "Lecturer"
+    ],
+
+    },
+
+    {
+      "page": 0,
+      "department": "Chemistry",
+      "university": "Bahir Dar University",
+      "staff": [
+    {
+      "name": "W/Giorgis Hilluf",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Tesfaye Shiferaw",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Yeshitila Asteraye",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Habtamu Gelaw",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Zebasil Tassew",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Chaltu Reta",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Belete Asefa",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Misganaw Tegegne",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Abrham Sendek",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Mequanent Lewuyehu",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Alemwork Tegegne",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Mulugeta Tessema",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Mengistu Gemech",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Solomon Libsu",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Muluken Aklilu",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Abebaw Adgo",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Tihitinna Asmellash",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Alemu Tesfaye",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Agegnehu Alemu",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Girma Kibatu Berihie",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Zelalem Yiberalign",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Tigist Ayalew",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Getinet Tamiru",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Delele Worku",
+      "title": "Professor"
+    },
+    {
+      "name": "Yonas Beyene",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Minbale Admas",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Minaleshewa Atlabachew",
+      "title": "Professor"
+    },
+    {
+      "name": "Hailu Sheferaw",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Getu Sitotaw",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Getasil Chanie",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Etagegnehu Assefa",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Bisratewongel Tegegne",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Belete Bedemo",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Atakilt Abebe",
+      "title": "Professor"
+    },
+    {
+      "name": "Alebel Nibret",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Addisie Alemayehu",
+      "title": "Lecturer"
+    },
+
+
+
+
+    {
+      "page": 0,
+      "department": "Physics",
+      "university": "Bahir Dar University",
+      "staff": [
+    {
+      "name": "Balew Getahun",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Hunegnaw Alem",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Mogese Wassaie",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Abrham Kassa",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Getnet Yirga",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Dereje Ayinekulu",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Meseret Lingerew",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Andargie Gerawork",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Amanuel Getahun",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Nigist Getachew",
+      "title": "Lecturer"
+    },
+    {
+      "name": "BIAZENLEGN SOLOMON",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Asnaku Tefera",
+      "title": "Lecturer"
+    },
+    {
+      "name": "U. Jaya Prakash Raju",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Addis Mekonnen",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Moges Tsega",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Amare Benor",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Gebregziabher Kahsay",
+      "title": "Professor"
+    },
+    {
+      "name": "Worku Dagne",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Tariku Arega",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Geletaw Behailu",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Dasash Maregu",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Chalachew Lingerew",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Eyerusalem Abebaw",
+      "title": "Assistant Lecturer"
+    },
+    {
+      "name": "Derejaw Senay",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Ambelu Tebabal",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Yeabsra Dagnaw",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Wudallew Debas",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Tsegaye Kassa",
+      "title": "Professor"
+    },
+    {
+      "name": "Tamiru Negussie",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Solomon Ashagre",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Sewmehon Mengistie",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Natinael Tazana",
+      "title": "Graduate Assistant"
+    },
+    {
+      "name": "Melessew Nigussie",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Kassa Demelash",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Hailetsion Mandie",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Haileeyesus Workineh",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Getnet Melese",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Getasew Admasu",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Getachew Tizazu",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Ephrem Minyibel",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Dires Gashu",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Ayana Yihunie",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Abebe Mesfin",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Desalegn Ayehu",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Birhanu Demeke",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Asmarech Eshet",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Abiy Tamiru",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Surafel Alayou",
+      "title": "Lecturer"
+    }
+  ],
+  
+
+{
+  "department": "Industrial Chemistry",
+  "university": "Bahir Dar University",
+  "staff": [
+    {
+      "name": "Fasika Kebede",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Esubalew Meku",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Yeshitila Matheos",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Tewabech Temesgen",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Tesfaye Tollosa",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Tamene Simachew",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Mezgebu Biresaw",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Tizita Yigletu",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Maru Dessie",
+      "title": "Assistant Professor"
+    },
+    {
+      "name": "Fantahun Aklog",
+      "title": "Associate Professor"
+    },
+    {
+      "name": "Bitew Ewinete",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Ayalsew Yemata",
+      "title": "Lecturer"
+    },
+    {
+      "name": "Abrham Balew",
+      "title": "Lecturer"
+    }
+  ],
+  
+  }
+}
+
+
+{
+  "institution": "Bahir Dar University",
+  "college": "College of Science",
+  "department": "Chemistry",
+  "page_type": "Academics",
+
+  "content": {
+    "background": "A government-initiated education program to respond to a crucial shortage of high school science teachers led in 1978 (1971 E.C.) to the establishment of Accelerated Science Teachers Training Program (ASSTP) in the premises of the then Alemaya College of Agriculture. Included in this training program was a Department of Chemistry that was charged with the task of offering a two-year diploma program to produce high school chemistry teachers. The Department of Chemistry was then transferred in 1984 (1976 E.C.) to the then Bahir Dar Teachers College, which was merged with Polytechnic Institute to form Bahir Dar University, whose inauguration was held in 2000 (1992 E.C.). The Department’s training level was raised in 1996 (1989 E.C.) to a four-year Bachelor of Education (B.Ed.) degree. Currently, the Department runs a four-year Bachelor of Science (B.Sc.) degree program based on a national harmonized curriculum developed in 2021.",
+
+    "program_quality": "The B.Sc. degree program is supported by a highly qualified academic staff who are dedicated to producing skilled graduates to contribute to the workforce of the country. Although the program meets the standards of the national workforce, the Department believes it should undergo national and international accreditation processes to ensure it fulfills all accreditation standards.",
+
+    "quality_assurance_framework": "The Higher Education Proclamation No. 351/2003 established the Higher Education Relevance and Quality Agency (HERQA) to ensure high-quality education in higher education institutions (HEIs). In 2022, the Ministry of Council restructured HERQA into the Education and Training Authority (ETA) through Decree No. 515/2022. ETA is now responsible for regulating, monitoring, and evaluating education quality, issuing accreditation, conducting quality audits, and verifying educational qualifications. It evaluates and accredits academic programs based on established standards to ensure their quality and relevance.",
+
+    "accreditation_context": "Moreover, No. 153/2008, Article 23 states that all HEIs of the country are required to undergo external quality assurance (EQA). Accordingly, Bahir Dar University has established a Total Quality Management (TQM) directorate, which ensures the quality and relevance of all academic programs and services. Under TQM, there are discipline-specific Quality Assurance Committees at the Department level.",
+
+    "self_evaluation": "Programs are self-evaluated in a systematic manner to address questions about program quality. The basis for decision making for improvement, development, or accreditation of academic programs is documented and evaluated regularly.",
+
+    "program_objective_statement": "The purpose of the self-evaluation report (SER) for the B.Sc. degree in chemistry program is to evaluate the program’s core functions, including teaching and learning, research, and community engagement. It also aims to determine current level of quality education and identify areas for improvement. This will play a crucial role in enhancing the program’s quality to meet expectations of staff, students, employers, and other stakeholders. Therefore, the objectives of the self-evaluation are to:",
+
+    "self_evaluation_objectives": [
+      "Determine if the program meets established standards of quality by ETA.",
+      "Identify strengths and weaknesses of the B.Sc. chemistry program.",
+      "See whether the B.Sc. degree chemistry program is ready for external accreditation."
+    ],
+
+    "general_information": {
+      "program_name": "B.Sc. Degree in Chemistry",
+      "institution": "Bahir Dar University",
+      "college": "College of Science",
+      "department": "Chemistry",
+      "program_level": "Undergraduate",
+      "mode_of_delivery": "Regular",
+      "language_of_instruction": "English",
+      "program_duration": "Four years"
+    }
+  }
+}
+
+
+
+
+
